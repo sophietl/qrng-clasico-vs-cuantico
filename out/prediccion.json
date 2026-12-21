@@ -1,0 +1,20 @@
+{
+  "java.util.Random": {
+    "observadas": 3,
+    "candidatos_estado": 1,
+    "aciertos": 1000,
+    "total": 1000
+  },
+  "MT19937": {
+    "observadas": 624,
+    "aciertos_exactos": 1000,
+    "total": 1000,
+    "acierto_bits": 1.0
+  },
+  "secrets": {
+    "observadas": 624,
+    "aciertos_exactos": 0,
+    "total": 1000,
+    "acierto_bits": 0.50375
+  }
+}

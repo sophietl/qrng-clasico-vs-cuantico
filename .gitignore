@@ -1,0 +1,7 @@
+# compilados y temporales
+*.class
+__pycache__/
+*.pyc
+.DS_Store
+# capturas binarias intermedias de Java (se regeneran)
+out/java_*.bin

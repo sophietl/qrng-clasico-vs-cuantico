@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrc}
+\toprule
+Fuente & Prop. 1s & Monobit & Rachas & $\chi^2$ (bloques 8 bits) & Autocorr. lag 1 & Resultado \\
+\midrule
+\texttt{java.util.Random} & 0.50026 & 0.6017 & 0.7280 & 0.0630 & 0.7271 & Pasa \\
+\texttt{MT19937} & 0.50027 & 0.5837 & 0.0539 & 0.4472 & 0.0537 & Pasa \\
+\texttt{secrets} & 0.50012 & 0.8072 & 0.4342 & 0.6112 & 0.4348 & Pasa \\
+\texttt{Qiskit Aer} & 0.50072 & 0.1499 & 0.5339 & 0.0675 & 0.5359 & Pasa \\
+\bottomrule
+\end{tabular}
